@@ -113,13 +113,13 @@ importers:
         version: link:../../packages/ui
       next:
         specifier: '>=16.4.1'
-        version: 16.4.5(@babel/core@7.29.17)(@types/node@26.6.6)(react-dom@19.3.1)(react@19.3.0)
+        version: 16.4.5(@babel/core@7.29.17)(@types/node@26.6.6)(react-dom@19.3.1)(react@19.3.1)
       react:
-        specifier: ^19.3.0
-        version: 19.3.0
+        specifier: ^19.3.1
+        version: 19.3.1
       react-dom:
         specifier: ^19.3.1
-        version: 19.3.1(react@19.3.0)
+        version: 19.3.1(react@19.3.1)
     devDependencies:
       '@jobforge/typescript-config':
         specifier: workspace:*
@@ -128,11 +128,11 @@ importers:
         specifier: ^26.6.6
         version: 26.6.6
       '@types/react':
-        specifier: ^19.3.0
-        version: 19.3.0
+        specifier: ^19.3.3
+        version: 19.3.3
       '@types/react-dom':
         specifier: ^19.3.0
-        version: 19.3.0(@types/react@19.3.0)
+        version: 19.3.0(@types/react@19.3.3)
       autoprefixer:
         specifier: ^10.6.2
         version: 10.6.2(postcss@8.5.28)
@@ -541,11 +541,11 @@ importers:
         specifier: ^26.6.6
         version: 26.6.6
       '@types/react':
-        specifier: ^19.3.0
-        version: 19.3.0
+        specifier: ^19.3.3
+        version: 19.3.3
       '@types/react-dom':
         specifier: ^19.3.0
-        version: 19.3.0(@types/react@19.3.0)
+        version: 19.3.0(@types/react@19.3.3)
       eslint:
         specifier: ^8.56.0
         version: 8.57.1
@@ -2412,18 +2412,18 @@ packages:
     resolution: {integrity: sha512-oN9ive//QSBkf19rfDv45M7eZPi0eEXylht2OLEXicu5b4KoQ1OzXIw+xDSGWxSxe1JmepRR/ZH283vsu518/Q==}
     dev: false
 
-  /@types/react-dom@19.3.0(@types/react@19.3.0):
+  /@types/react-dom@19.3.0(@types/react@19.3.3):
     resolution: {integrity: sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==}
     peerDependencies:
       '@types/react': ^19.3.0
     dependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
     dev: true
 
-  /@types/react@19.3.0:
-    resolution: {integrity: sha512-N0rFCuH9YoxG9/m61l9MfpJKfmLOVU0em7ipIz6TRgSSkvReLB9vL85GB+yr8Bs5leqpvg96JSwF4ZS1s4viQg==}
+  /@types/react@19.3.3:
+    resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
     dependencies:
-      csstype: 3.2.3
+      csstype: 3.2.4
     dev: true
 
   /@types/ws@8.18.1:
@@ -3415,8 +3415,8 @@ packages:
       shebang-command: 2.0.0
       which: 2.0.2
 
-  /csstype@3.2.3:
-    resolution: {integrity: sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==}
+  /csstype@3.2.4:
+    resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
     dev: true
 
   /damerau-levenshtein@1.0.8:
@@ -5310,7 +5310,7 @@ packages:
       content-type: 2.1.0
     dev: false
 
-  /next@16.4.5(@babel/core@7.29.17)(@types/node@26.6.6)(react-dom@19.3.1)(react@19.3.0):
+  /next@16.4.5(@babel/core@7.29.17)(@types/node@26.6.6)(react-dom@19.3.1)(react@19.3.1):
     resolution: {integrity: sha512-rmdfsWosjTUO+6R0S3KokoIk6Kj0sWDRTe86tZHdqaWH/oXq/udX3/4xb+YQi7aWbyEFoglDU54kaifLCdXbBw==}
     engines: {node: '>=20.9.0'}
     hasBin: true
@@ -5336,9 +5336,9 @@ packages:
       baseline-browser-mapping: 2.11.29
       caniuse-lite: 1.0.30001816
       postcss: 8.5.23
-      react: 19.3.0
-      react-dom: 19.3.1(react@19.3.0)
-      styled-jsx: 5.1.6(@babel/core@7.29.17)(react@19.3.0)
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+      styled-jsx: 5.1.6(@babel/core@7.29.17)(react@19.3.1)
     optionalDependencies:
       '@next/swc-darwin-arm64': 16.4.5
       '@next/swc-darwin-x64': 16.4.5
@@ -5779,12 +5779,12 @@ packages:
       scheduler: 0.23.2
     dev: false
 
-  /react-dom@19.3.1(react@19.3.0):
+  /react-dom@19.3.1(react@19.3.1):
     resolution: {integrity: sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ==}
     peerDependencies:
       react: ^19.3.1
     dependencies:
-      react: 19.3.0
+      react: 19.3.1
       scheduler: 0.28.0
     dev: false
 
@@ -5799,8 +5799,8 @@ packages:
       loose-envify: 1.4.0
     dev: false
 
-  /react@19.3.0:
-    resolution: {integrity: sha512-E8LUcbtBWt20bbl2YoHfx4ZDBdxVTfOKtCZn9cDSJ4l6/nuoApcpIBcj47t2wZoVX8g2ZHuMHbiShgCR1T5Sog==}
+  /react@19.3.1:
+    resolution: {integrity: sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==}
     engines: {node: '>=0.10.0'}
     dev: false
 
@@ -6333,7 +6333,7 @@ packages:
     engines: {node: '>=8'}
     dev: true
 
-  /styled-jsx@5.1.6(@babel/core@7.29.17)(react@19.3.0):
+  /styled-jsx@5.1.6(@babel/core@7.29.17)(react@19.3.1):
     resolution: {integrity: sha512-qSVyDTeMotdvQYoHWLNGwRFJHC+i+ZvdBRYosOFgC+Wg1vx4frN2/RG/NA7SYqqvKNLf39P2LSRA2pu6n0XYZA==}
     engines: {node: '>= 12.0.0'}
     peerDependencies:
@@ -6348,7 +6348,7 @@ packages:
     dependencies:
       '@babel/core': 7.29.17
       client-only: 0.0.1
-      react: 19.3.0
+      react: 19.3.1
     dev: false
 
   /sucrase@3.35.1:
